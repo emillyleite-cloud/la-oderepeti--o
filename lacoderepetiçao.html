@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laços de Repetição</title>
+</head>
+<body>
+
+    <h2>While</h2>
+    <p id="While"></p>
+
+    <h2>For</h2>
+    <p id="For"></p>
+
+    <h2>Tabuada</h2>
+    <p id="tab"></p>
+
+</body>
+<script>
+
+    // Laço While
+    let contador = 1;
+    let text = "";
+
+    while(contador <= 5){ 
+        text = text + "O número é: " + contador + "<br>";
+        contador++;
+    }
+
+    document.getElementById("While").innerHTML = text;
+
+
+    // Laço FOR
+    let texto = "";
+
+    for(let cont = 1; cont <= 10; cont++){
+        texto = texto + "O número é: " + cont + "<br>";
+    }
+
+    document.getElementById("For").innerHTML = texto;
+    
+    //Tabuada S
+    let res = "";
+    for(let cont=0; cont<=10; cont++){
+        res = res + "5 X" +cont+" = "+5*cont+"<br>";
+    } 
+    document.getElementById("tab").innerHTML = res;
+
+</script>
+</html>
